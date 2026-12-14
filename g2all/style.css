@@ -1,5 +1,5 @@
 html {
-    background-image: url('g2all-background.webp');
+    background-image: url('img.jpg');
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
@@ -138,20 +138,4 @@ a {
     .gss-name {
         font-size: 11px;
     }
-}
-
-
-/* GAMESTOPSHOP logo: visible on both first load and offline-cache screens */
-.gss-logo-wrap {
-    width: min(92vw, 680px);
-    margin: 12px auto 4px;
-    text-align: center;
-}
-.gss-logo {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 155px;
-    object-fit: contain;
-    margin: 0 auto;
 }
