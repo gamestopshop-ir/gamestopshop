@@ -1,9 +1,9 @@
 CACHE MANIFEST 
-# GAMESTOPSHOP-CACHE-REFRESH-20261214-2
+gamestopshop-logo.jpg
 
 CACHE: 
-g2all-background.webp
-style.css
+../style.css
+../waves.svg
 goldhen_2.4b18.14.bin
 index.html
 700\alert.js
