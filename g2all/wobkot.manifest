@@ -1,19 +1,20 @@
 CACHE MANIFEST
-# GAMESTOPSHOP-OFFLINE-LOGO-20261215-1
+# GAMESTOPSHOP-OFFLINE-CACHE-20261215-2
 gamestopshop-logo.jpg
 
 CACHE:
-../style.css
-../waves.svg
+gamestopshop-logo.jpg
+style.css
+img.jpg
 goldhen_2.4b18.14.bin
 index.html
-wobkot\kernel.js
-wobkot\main.js
-wobkot\misc.js
-wobkot\userland.js
-wobkot\worker.js
-wobkot\ps4\afterglow.js
-wobkot\ps4\impl.js
+wobkot/kernel.js
+wobkot/main.js
+wobkot/misc.js
+wobkot/userland.js
+wobkot/worker.js
+wobkot/ps4/afterglow.js
+wobkot/ps4/impl.js
 
 NETWORK:
 *
