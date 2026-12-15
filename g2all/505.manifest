@@ -1,13 +1,14 @@
 CACHE MANIFEST
-# GAMESTOPSHOP-OFFLINE-LOGO-20261215-1
+# GAMESTOPSHOP-OFFLINE-CACHE-20261215-2
 gamestopshop-logo.jpg
 
 CACHE:
-../style.css
-../waves.svg
+gamestopshop-logo.jpg
+style.css
+img.jpg
 goldhen_2.4b18.14.bin
 index.html
-505\exploit.js
+505/exploit.js
 
 NETWORK:
 *
