@@ -1,5 +1,5 @@
 html {
-    background-image: url('img.jpg');
+    background-image: url('g2all-background.webp');
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
@@ -139,3 +139,5 @@ a {
         font-size: 11px;
     }
 }
+
+

@@ -1,14 +1,12 @@
-CACHE MANIFEST
-# GAMESTOPSHOP-OFFLINE-CACHE-20261215-2
-gamestopshop-logo.jpg
+CACHE MANIFEST 
 
-CACHE:
-gamestopshop-logo.jpg
+CACHE: 
+g2all-background.webp
+gamestopshop-logo.png
 style.css
-img.jpg
 goldhen_2.4b18.14.bin
 index.html
-505/exploit.js
+505\exploit.js
 
-NETWORK:
-*
+NETWORK: 
+* 
