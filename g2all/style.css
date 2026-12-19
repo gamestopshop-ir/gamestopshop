@@ -141,3 +141,24 @@ a {
 }
 
 
+
+
+/* GAMESTOPSHOP logo - shared by online and offline cache pages */
+.gss-logo-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 8px 12px 2px;
+    box-sizing: border-box;
+}
+.gss-logo {
+    display: block;
+    width: min(460px, 72vw);
+    max-height: 150px;
+    height: auto;
+    object-fit: contain;
+}
+@media (max-width: 700px) {
+    .gss-logo { width: min(340px, 78vw); max-height: 112px; }
+}
