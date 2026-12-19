@@ -142,3 +142,7 @@ a {
 
 
 
+
+
+/* Hide any stale cached GAMESTOPSHOP overlay logo; keep the logo baked into the background image. */
+.gss-logo-wrap, img.gss-logo { display: none !important; }
