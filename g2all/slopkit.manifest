@@ -2,7 +2,7 @@ CACHE MANIFEST
 # Updated GAMESTOPSHOP branded background
 # Layout correction: prevent text overlap with background logo
 # Hide duplicate overlay logo - refresh offline cache
-# GAMESTOPSHOP background cache refresh 2026-12-19
+# GAMESTOPSHOP offline image cache fix 2026-12-19-2105
 
 CACHE:
 img.jpg
