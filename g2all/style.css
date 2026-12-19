@@ -5,7 +5,7 @@ html {
     background-color: #000;
 }
 body {
-    background-image: url('./img.jpg?v=20261219-2') !important;
+    background-image: url('img.jpg') !important;
     background-position: center center;
     background-size: cover;
     background-attachment: fixed;
