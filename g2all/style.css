@@ -5,12 +5,12 @@ html {
     background-color: #000;
 }
 body {
-    background-image: url('img.jpg');
+    background-image: url('./img.jpg?v=20261219-2') !important;
     background-position: center center;
     background-size: cover;
     background-attachment: fixed;
     background-repeat: no-repeat;
-    background-color: #24272b;
+    background-color: #000 !important;
     color: white;
     text-align: center;
     overflow: hidden;
