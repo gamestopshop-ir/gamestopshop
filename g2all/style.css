@@ -146,3 +146,49 @@ a {
 
 /* Hide any stale cached GAMESTOPSHOP overlay logo; keep the logo baked into the background image. */
 .gss-logo-wrap, img.gss-logo { display: none !important; }
+
+
+/* Layout correction: keep the status text clear of the centered background logo. */
+html, body {
+    min-height: 100%;
+}
+body {
+    margin: 0;
+    padding: 10px 8px 0;
+    box-sizing: border-box;
+    position: relative;
+    min-height: 100vh;
+}
+body > h1:first-of-type {
+    margin: 8px 0 0;
+    padding: 0 8px;
+    font-size: 24px;
+    line-height: 1.25;
+    position: relative;
+    z-index: 2;
+}
+body > hr,
+body > br {
+    display: none;
+}
+body > h1:not(:first-of-type):not(#msgs) {
+    display: none !important;
+}
+#msgs {
+    position: absolute;
+    top: 145px;
+    left: 3%;
+    width: 94%;
+    margin: 0 !important;
+    padding: 0 4px;
+    box-sizing: border-box;
+    font-size: 25px !important;
+    line-height: 1.25;
+    text-align: center;
+    z-index: 2;
+    text-shadow: 2px 2px 4px #000, -1px -1px 3px #000;
+}
+@media (max-width: 700px) {
+    body > h1:first-of-type { font-size: 19px; }
+    #msgs { top: 135px; font-size: 21px !important; }
+}
