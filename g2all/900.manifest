@@ -1,10 +1,10 @@
 CACHE MANIFEST
+# Updated GAMESTOPSHOP branded background
 # Layout correction: prevent text overlap with background logo
 # Hide duplicate overlay logo - refresh offline cache
 # GAMESTOPSHOP logo layout update 2026-12-19
 
 CACHE: 
-g2all-background.webp
 gamestopshop-logo.png
 style.css
 goldhen_2.4b18.14.bin
@@ -34,3 +34,5 @@ index.html
 
 NETWORK: 
 * 
+
+gamestopshop-background.webp
