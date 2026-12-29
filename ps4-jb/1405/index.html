@@ -270,10 +270,14 @@ body.fail #dbgStage,body.done .st-note{display:none!important}
 .st-row.active{color:#ffe566;font-weight:800}
 .st-note{margin:.5rem 0 0;padding-top:.45rem;border-top:1px solid rgba(255,255,255,.16);font-size:1rem;font-weight:700;color:#e6efff;text-align:center;line-height:1.35}
 #msg,#log,#hdr-st,#bar,#payload-select,#btn-hen{display:none!important}
+
+.brand-logo{position:fixed;left:1.25rem;top:1rem;z-index:60;width:clamp(110px,13vw,190px);max-height:82px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35));}
+@media(max-width:1100px){.brand-logo{left:.75rem;top:.65rem;width:112px;max-height:54px;}}
 </style>
 </head>
 <body>
 <div class="wrap">
+<img class="brand-logo" src="../gamestopshop-logo.png" alt="GAMESTOPSHOP">
   <div class="ver-pill" id="appVer">9.00-14.05</div>
 
   <div id="splash" aria-hidden="false">
