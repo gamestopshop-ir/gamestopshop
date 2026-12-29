@@ -249,6 +249,29 @@ body.fail #runSteps{display:none!important}
 
 .brand-logo{position:fixed;left:1.25rem;top:1rem;z-index:60;width:clamp(110px,13vw,190px);max-height:82px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35));}
 @media(max-width:1100px){.brand-logo{left:.75rem;top:.65rem;width:112px;max-height:54px;}}
+
+/* Large local clock: uses the console's own clock and works without network. */
+.offline-clock{
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+  min-width:13rem;margin:.75rem auto .45rem;padding:.38rem 1.15rem .5rem;
+  border:1.5px solid #ffe566;border-radius:18px;background:rgba(8,25,82,.48);
+  box-shadow:0 0 16px rgba(255,229,102,.12);
+}
+.offline-clock .clock-label{
+  color:#d7e2ff;font-size:.72rem;font-weight:800;letter-spacing:.18em;line-height:1.2;
+}
+.offline-clock time{
+  display:block;color:#ffe566;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;
+  font-size:2.55rem;font-weight:900;line-height:1.2;letter-spacing:.08em;
+  font-variant-numeric:tabular-nums;text-shadow:0 0 12px rgba(255,229,102,.2);
+}
+@media(max-width:600px){
+  .offline-clock{min-width:11rem;margin:.6rem auto .35rem;padding:.3rem .8rem .38rem}
+  .offline-clock time{font-size:2.15rem}
+}
+@media(min-width:1500px) and (min-height:781px){
+  .offline-clock time{font-size:3.1rem}
+}
 </style>
 </head>
 <body>
@@ -293,6 +316,11 @@ window.jailbreakSuccess = function () {
             <i></i>
           </div>
         </div>
+        
+        <div class="offline-clock" aria-label="Console local time">
+          <span class="clock-label">LOCAL TIME</span>
+          <time id="offlineClockHome">--:--:--</time>
+        </div>
         <div class="startrow">
           <button id="run" type="button">Start</button>
         </div>
@@ -324,6 +352,11 @@ window.jailbreakSuccess = function () {
           </svg>
           <i></i>
         </div>
+      </div>
+      
+      <div class="offline-clock" aria-label="Console local time">
+        <span class="clock-label">LOCAL TIME</span>
+        <time id="offlineClockRun">--:--:--</time>
       </div>
       <p class="pill-run" id="status" aria-live="polite">Preparing...</p>
       <div id="runSteps" aria-label="Progress">
@@ -1139,6 +1172,24 @@ window.jailbreakSuccess = function () {
   }
 })();
 </script>
+
+<script>
+/* This clock is fully offline: it reads the PS4 system clock, not a server. */
+(function () {
+  function updateOfflineClock() {
+    var d = new Date();
+    function two(n) { return n < 10 ? '0' + n : String(n); }
+    var value = two(d.getHours()) + ':' + two(d.getMinutes()) + ':' + two(d.getSeconds());
+    var homeClock = document.getElementById('offlineClockHome');
+    var runClock = document.getElementById('offlineClockRun');
+    if (homeClock) homeClock.textContent = value;
+    if (runClock) runClock.textContent = value;
+  }
+  updateOfflineClock();
+  setInterval(updateOfflineClock, 1000);
+})();
+</script>
+
 </body>
 </html>
 
