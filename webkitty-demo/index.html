@@ -3,57 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070b14">
-<title>GAMESTOPSHOP | میزبان WebKitty PS4</title>
+<meta name="theme-color" content="#05070c">
+<title>GAMESTOPSHOP | WebKitty</title>
 <style>
-:root{color-scheme:dark;--blue:#08b9ff;--gold:#e8c46f}
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif}
-body{min-height:100vh;background:radial-gradient(ellipse at 18% 12%,#063b62 0,transparent 38%),radial-gradient(ellipse at 82% 25%,#4a1018 0,transparent 34%),linear-gradient(145deg,#03050a,#0b1423 56%,#08090e);color:#f7f9ff;display:flex;align-items:center;justify-content:center;padding:22px}
-main{width:min(1050px,100%);text-align:center}
-.panel{padding:clamp(22px,4vw,48px);border:1px solid #ffffff25;border-radius:26px;background:linear-gradient(145deg,#090f1beF,#070a12f2);box-shadow:0 22px 75px #000b,0 0 42px #009dff1c}
-.brand{width:100%;max-width:900px;height:auto;display:block;margin:0 auto 26px;object-fit:contain;filter:drop-shadow(0 8px 20px #0009)}
-.tagline{color:var(--gold);font-size:clamp(14px,2vw,19px);margin:0 0 24px}
-h1{font-size:clamp(26px,4.4vw,42px);margin:0 0 12px}
-h1 span{color:var(--blue)}
-.intro{color:#c6d1df;font-size:clamp(14px,1.8vw,17px);line-height:2;margin:0 auto 24px;max-width:760px}
-.spec{display:inline-block;padding:9px 18px;border:1px solid #16b8ff66;border-radius:999px;color:#a8e7ff;background:#0b2940;margin-bottom:20px}
-.launch{display:inline-block;text-decoration:none;color:#06101a;font-weight:bold;font-size:18px;padding:15px 32px;border-radius:13px;background:linear-gradient(100deg,#16b8ff,#9beaff);box-shadow:0 0 24px #16b8ff44}
-.launch:focus,.launch:hover{outline:2px solid white;outline-offset:4px}
-.notice{margin:25px auto 0;padding:16px 18px;max-width:780px;border:1px solid #e8c46f55;border-radius:14px;background:#3a2a101c;color:#e8d8ae;line-height:2;font-size:13px}
-footer{margin-top:24px;color:#8796aa;font-size:12px}
-.offline-status{display:inline-block;margin-top:18px;padding:9px 15px;border:1px solid #ffffff2b;border-radius:10px;color:#cbd5e1;font-size:12px;background:#ffffff0a}
-.offline-status.ready{border-color:#3acb8b88;color:#9cf0c5}
-
-@media(max-width:560px){body{padding:12px}.panel{border-radius:18px}.brand{max-width:100%;margin-bottom:20px}.launch{width:100%;padding:14px}}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif;background:#05070c;color:#f5f7fb}
+header{background:linear-gradient(120deg,#071426,#101018);border-bottom:2px solid #d8b45d;text-align:center;padding:12px 16px}
+.logo{display:block;width:min(760px,94vw);max-height:180px;object-fit:contain;margin:0 auto 5px}
+.tag{color:#e8c46f;font-size:clamp(13px,2vw,18px);margin:4px 0}
+h1{font-size:clamp(18px,3vw,26px);margin:8px 0;color:#e8c46f}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:10px;background:#0a101a}
+a{display:inline-block;text-decoration:none;background:#12b9f4;color:#00121c;font-weight:bold;border-radius:9px;padding:11px 20px}
+.note{font-size:12px;color:#cbd5e1;text-align:center;padding:8px 12px;line-height:1.8}
+iframe{display:block;width:100%;height:calc(100vh - 270px);min-height:480px;border:0;background:#fff}
+#offlineStatus{color:#9cf0c5}
+@media(max-width:600px){.logo{max-height:125px}iframe{height:calc(100vh - 235px);min-height:400px}}
 </style>
 </head>
 <body>
-<main><section class="panel">
-<img class="brand" src="../g2all/gamestopshop-logo.png" alt="لوگوی اصلی GAMESTOPSHOP">
-<p class="tagline">مرکز تخصصی تعمیرات کنسول‌های بازی</p>
-<h1>میزبان <span>WebKitty</span> پلی‌استیشن ۴</h1>
-<p class="intro">نسخه نمایشی فارسی با نشان اصلی GAMESTOPSHOP</p>
-<div class="spec">ویژه بررسی روی PS4 با فریمور ۱۴.۰۵</div><br>
-<a class="launch" href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener noreferrer">ورود به وب‌سایت رسمی WebKitty</a>
-<div class="notice"><strong>توجه:</strong> این صفحه فعلاً پیش‌نمایش ظاهری و فارسی است و خودش میزبان جیلبریک یا فایل‌های آفلاین WebKitty نیست. پشتیبانی واقعی از فریمور ۱۴.۰۵ و اجرای آفلاین باید جداگانه روی کنسول آزمایش و تأیید شود.</div>
-<div id="offlineStatus" class="offline-status">در حال آماده‌سازی ذخیره آفلاین لوگو و صفحه…</div>\n<footer>GAMESTOPSHOP · پیش‌نمایش مستقل WebKitty</footer>
-</section></main>
+<header>
+<img class="logo" src="../g2all/gamestopshop-logo.png" alt="GAMESTOPSHOP">
+<p class="tag">مرکز تخصصی تعمیرات کنسول‌های بازی</p>
+<h1>WebKitty | پلی‌استیشن ۴</h1>
+</header>
+<div class="actions">
+<a href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener noreferrer">باز کردن مستقیم WebKitty</a>
+</div>
+<p class="note">اگر صفحه WebKitty در کادر پایین باز نشد، سایت اصلی اجازه نمایش داخل این صفحه را نمی‌دهد؛ از دکمه بالا استفاده کنید. <span id="offlineStatus">در حال بررسی ذخیره آفلاین…</span></p>
+<iframe src="https://webkitty.arabpixel.net/" title="WebKitty"></iframe>
 <script>
-(function () {
-  var status = document.getElementById("offlineStatus");
-  if (!("serviceWorker" in navigator)) {
-    status.textContent = "ذخیره آفلاین در این مرورگر پشتیبانی نمی‌شود.";
-    return;
-  }
-  window.addEventListener("load", function () {
-    navigator.serviceWorker.register("./sw.js").then(function () {
-      status.textContent = "ذخیره آفلاین فعال شد؛ صفحه را یک‌بار آنلاین باز نگه دارید تا لوگو ذخیره شود.";
-      status.classList.add("ready");
-    }).catch(function () {
-      status.textContent = "ذخیره آفلاین فعال نشد؛ پشتیبانی مرورگر را بررسی کنید.";
-    });
-  });
+(function(){
+ var s=document.getElementById("offlineStatus");
+ if(!("serviceWorker" in navigator)){s.textContent=" | این مرورگر ذخیره آفلاین را پشتیبانی نمی‌کند.";return;}
+ window.addEventListener("load",function(){
+  navigator.serviceWorker.register("./sw.js").then(function(){
+   s.textContent=" | ذخیره آفلاین پوسته و لوگو ثبت شد؛ برای اطمینان با قطع اینترنت آزمایش کنید.";
+  }).catch(function(){s.textContent=" | ثبت ذخیره آفلاین ناموفق بود.";});
+ });
 })();
 </script>
-</body></html>
+</body>
+</html>
