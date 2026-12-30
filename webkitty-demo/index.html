@@ -7,7 +7,8 @@
 <title>GAMESTOPSHOP | WebKitty</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Tahoma,Arial,sans-serif;background:#05070c;color:#f5f7fb}
-header{position:sticky;top:0;z-index:1000;background:linear-gradient(120deg,#071426,#101018);border-bottom:2px solid #d8b45d;text-align:center;padding:8px 16px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+header{position:fixed;top:0;left:0;right:0;width:100%;z-index:99999;background:linear-gradient(120deg,#071426,#101018);border-bottom:2px solid #d8b45d;text-align:center;padding:8px 16px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+body{padding-top:270px}
 .logo{display:block;width:min(760px,94vw);max-height:180px;object-fit:contain;margin:0 auto 5px}
 .tag{color:#e8c46f;font-size:clamp(13px,2vw,18px);margin:4px 0}
 h1{font-size:clamp(18px,3vw,26px);margin:8px 0;color:#e8c46f}
@@ -16,7 +17,7 @@ a{display:inline-block;text-decoration:none;background:#12b9f4;color:#00121c;fon
 .note{font-size:12px;color:#cbd5e1;text-align:center;padding:8px 12px;line-height:1.8}
 iframe{display:block;width:100%;height:calc(100vh - 270px);min-height:480px;border:0;background:#fff}
 #offlineStatus{color:#9cf0c5}
-@media(max-width:600px){.logo{max-height:125px}iframe{height:calc(100vh - 235px);min-height:400px}}
+@media(max-width:600px){body{padding-top:205px}.logo{max-height:125px}iframe{height:calc(100vh - 235px);min-height:400px}}
 </style>
 </head>
 <body>
@@ -5027,22 +5028,22 @@ d+1ivui6LkD8ZIa2u7u7t7fnvT8+Pu66LoxzL56JTXQMi5ashS0KW/SuDzsK
 o0aZEnVBZBy8+lAtNQC8cwDOz8//5E/+xFr7u7/7u5/+9Kdv3br1nZdf/v//
 yZ+89vprP3rzzaKwe3t7J8fHi+WS2biwuzBbKL2/ih7d/1Nu/weBAoB7TTKe
 pAAAAABJRU5ErkJggg==" alt="GAMESTOPSHOP">
-<p class="tag">مرکز تخصصی تعمیرات کنسول‌های بازی</p>
-<h1>WebKitty | پلی‌استیشن ۴</h1>
+<p class="tag">Professional Game Console Repair Center</p>
+<h1>WebKitty | PlayStation 4</h1>
 </header>
 <div class="actions">
-<a href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener noreferrer">باز کردن مستقیم WebKitty</a>
+<a href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener noreferrer">Open WebKitty Directly</a>
 </div>
-<p class="note">اگر صفحه WebKitty در کادر پایین باز نشد، سایت اصلی اجازه نمایش داخل این صفحه را نمی‌دهد؛ از دکمه بالا استفاده کنید. <span id="offlineStatus">در حال بررسی ذخیره آفلاین…</span></p>
+<p class="note">If WebKitty does not load below, the original website may block embedding. Use the button above. <span id="offlineStatus">Checking offline storage...</span></p>
 <iframe src="https://webkitty.arabpixel.net/" title="WebKitty"></iframe>
 <script>
 (function(){
  var s=document.getElementById("offlineStatus");
- if(!("serviceWorker" in navigator)){s.textContent=" | این مرورگر ذخیره آفلاین را پشتیبانی نمی‌کند.";return;}
+ if(!("serviceWorker" in navigator)){s.textContent=" | This browser does not support offline storage.";return;}
  window.addEventListener("load",function(){
   navigator.serviceWorker.register("./sw.js").then(function(){
-   s.textContent=" | ذخیره آفلاین پوسته و لوگو ثبت شد؛ برای اطمینان با قطع اینترنت آزمایش کنید.";
-  }).catch(function(){s.textContent=" | ثبت ذخیره آفلاین ناموفق بود.";});
+   s.textContent=" | Offline page and logo cached. Test again with internet disconnected.";
+  }).catch(function(){s.textContent=" | Offline storage registration failed.";});
  });
 })();
 </script>
