@@ -1,0 +1,16 @@
+﻿CACHE MANIFEST
+# rev 27
+# rev 6
+
+index.html
+f.ttf
+goldhen.bin
+rpc_worker.js
+
+../gamestopshop-logo.png
+
+NETWORK:
+*
+
+FALLBACK:
+index.html index.html
