@@ -247,8 +247,8 @@ body.fail #runSteps{display:none!important}
 .rstep.active{border-color:#ffe566;color:#ffe566;background:#1239a8;font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
 
-.brand-logo{position:fixed;left:1.25rem;top:1rem;z-index:60;width:clamp(110px,13vw,190px);max-height:82px;object-fit:contain;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35));}
-@media(max-width:1100px){.brand-logo{left:.75rem;top:.65rem;width:112px;max-height:54px;}}
+.brand-logo{position:fixed!important;left:12px!important;top:12px!important;z-index:99999!important;width:180px!important;height:auto!important;max-height:88px!important;display:block!important;visibility:visible!important;opacity:1!important;object-fit:contain;pointer-events:none;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4));}
+@media(max-width:1100px){.brand-logo{left:8px!important;top:8px!important;width:128px!important;max-height:64px!important;}}
 
 /* Large local clock: uses the console's own clock and works without network. */
 .offline-clock{
