@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" manifest="cache.appcache">
+<html lang="fa" dir="rtl" manifest="cache.appcache">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>PS4 9.00-14.05 Jailbreak</title>
+<title>GameStopShop | هاست جیلبریک PS4</title>
 <style>
 /* ===== UI: base & layout (options rail width: 23rem; keep .wrap padding-right, .ver-pill right and #footer right in sync) ===== */
 *{margin:0;padding:0;-webkit-box-sizing:border-box;box-sizing:border-box}
@@ -1222,6 +1222,24 @@ window.jailbreakSuccess = function () {
 })();
 </script>
 
+
+<script>
+(function(){
+ try{
+  document.documentElement.lang='fa'; document.documentElement.dir='rtl';
+  document.title='GameStopShop | هاست جیلبریک PS4';
+  var st=document.createElement('style');
+  st.textContent=':root{color-scheme:dark}body{direction:rtl!important;text-align:center;background:#070d18!important;color:#55d9ff!important}#homeCard,#homeInfo,#loader .postjb-card,#loaderInfo,.settings{background:#101c2d!important;border-color:#176b91!important;color:#d9f5ff!important}.home-title,.home-div,.home-div i,.home-div .home-lock,.ver-pill,.settings .label,.settings .label.slim,.settings .mini,#homeInfo .label,#loaderInfo .label{color:#55d9ff!important}.ver-pill,.settings .mini{background:#101c2d!important;border-color:#55d9ff!important}.hi-chip{background:#070d18!important;border-color:#176b91!important}.hi-chip .k,.hi-chip.ok .k,.hi-chip.ok b{color:#55d9ff!important}.settings .opt{background:rgba(85,217,255,.10)!important;border-color:#55d9ff!important;color:#55d9ff!important}.settings .opt .d,#sub,#footer{color:#c5eaff!important}#run,#status.pill-run,#statusMsg .pill-run,#successMsg{background:#55d9ff!important;color:#071321!important}#run.retry{background:#26cfff!important}.gss-brand{display:flex;align-items:center;justify-content:center;width:min(620px,96%);margin:0 auto 18px;padding:8px 14px;border:1px solid rgba(85,217,255,.55);border-radius:18px;background:rgba(16,28,45,.85);box-shadow:0 0 18px rgba(38,207,255,.12)}.gss-brand img{display:block;width:min(440px,85vw);max-height:105px;object-fit:contain;border-radius:8px}@media(max-width:600px){.gss-brand{margin-bottom:12px;padding:6px}.gss-brand img{max-height:76px}}';
+  document.head.appendChild(st);
+  var b=document.createElement('div');b.className='gss-brand';b.innerHTML='<img src="gamestopshop-logo.png" alt="GameStopShop">';
+  var w=document.querySelector('.wrap');if(w)w.insertBefore(b,w.firstChild);
+  var map={'Press Start when ready':'برای شروع، دکمه شروع را بزنید','Start':'شروع','Console info':'اطلاعات کنسول','Console':'کنسول','Model':'مدل','Chain':'زنجیره اجرا','FW':'فریمور','Preparing...':'در حال آماده‌سازی...','Preparing':'آماده‌سازی','Jailbreaking':'در حال جیلبریک','Done':'پایان','DONE':'انجام شد','Jailbroken':'جیلبریک با موفقیت انجام شد','Jailbreak failed - refresh the page and try again':'جیلبریک ناموفق بود؛ صفحه را تازه‌سازی کنید و دوباره تلاش کنید','Payloads':'پِی‌لودها','Payload':'پِی‌لود','Options':'تنظیمات','Recent':'سوابق اجرا','Clear Log':'پاک‌کردن گزارش','No runs yet':'هنوز اجرایی ثبت نشده است','Developed by':'طراحی و توسعه','Progress':'روند اجرا','Already jailbroken this session.':'در این نشست، جیلبریک قبلاً انجام شده است.','Caching offline files...':'در حال ذخیره فایل‌ها برای اجرای آفلاین...','Cached offline - Press Start when ready':'ذخیره آفلاین انجام شد؛ برای شروع دکمه شروع را بزنید','Offline cache ready - Press Start':'حافظه آفلاین آماده است؛ دکمه شروع را بزنید','Cache updated - Reloading...':'حافظه به‌روزرسانی شد؛ در حال بارگذاری مجدد...','FAILED':'ناموفق','WAIT':'در انتظار','FAIL':'خطا','GoldHEN':'GoldHEN'};
+  function walk(n){if(n.nodeType===3){var t=n.nodeValue;Object.keys(map).forEach(function(k){t=t.split(k).join(map[k])});n.nodeValue=t}else if(n.nodeType===1&&!/^(SCRIPT|STYLE)$/.test(n.tagName)){for(var i=0;i<n.childNodes.length;i++)walk(n.childNodes[i])}}
+  walk(document.body);
+  if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){if(m.addedNodes)m.addedNodes.forEach(walk);if(m.type==='characterData')walk(m.target)})}).observe(document.body,{subtree:true,childList:true,characterData:true});
+ }catch(e){}
+})();
+</script>
 </body>
 </html>
 
