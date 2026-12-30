@@ -1,8 +1,7 @@
-const CACHE_NAME = "gamestopshop-webkitty-v1";
+const CACHE_NAME = "gamestopshop-webkitty-v2";
 const ASSETS = [
   "./",
   "./index.html",
-  "../g2all/gamestopshop-logo.png"
 ];
 
 self.addEventListener("install", event => {
