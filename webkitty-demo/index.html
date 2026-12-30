@@ -22,6 +22,9 @@ h1 span{color:var(--blue)}
 .launch:focus,.launch:hover{outline:2px solid white;outline-offset:4px}
 .notice{margin:25px auto 0;padding:16px 18px;max-width:780px;border:1px solid #e8c46f55;border-radius:14px;background:#3a2a101c;color:#e8d8ae;line-height:2;font-size:13px}
 footer{margin-top:24px;color:#8796aa;font-size:12px}
+.offline-status{display:inline-block;margin-top:18px;padding:9px 15px;border:1px solid #ffffff2b;border-radius:10px;color:#cbd5e1;font-size:12px;background:#ffffff0a}
+.offline-status.ready{border-color:#3acb8b88;color:#9cf0c5}
+
 @media(max-width:560px){body{padding:12px}.panel{border-radius:18px}.brand{max-width:100%;margin-bottom:20px}.launch{width:100%;padding:14px}}
 </style>
 </head>
@@ -34,6 +37,23 @@ footer{margin-top:24px;color:#8796aa;font-size:12px}
 <div class="spec">ویژه بررسی روی PS4 با فریمور ۱۴.۰۵</div><br>
 <a class="launch" href="https://webkitty.arabpixel.net/" target="_blank" rel="noopener noreferrer">ورود به وب‌سایت رسمی WebKitty</a>
 <div class="notice"><strong>توجه:</strong> این صفحه فعلاً پیش‌نمایش ظاهری و فارسی است و خودش میزبان جیلبریک یا فایل‌های آفلاین WebKitty نیست. پشتیبانی واقعی از فریمور ۱۴.۰۵ و اجرای آفلاین باید جداگانه روی کنسول آزمایش و تأیید شود.</div>
-<footer>GAMESTOPSHOP · پیش‌نمایش مستقل WebKitty</footer>
+<div id="offlineStatus" class="offline-status">در حال آماده‌سازی ذخیره آفلاین لوگو و صفحه…</div>\n<footer>GAMESTOPSHOP · پیش‌نمایش مستقل WebKitty</footer>
 </section></main>
+<script>
+(function () {
+  var status = document.getElementById("offlineStatus");
+  if (!("serviceWorker" in navigator)) {
+    status.textContent = "ذخیره آفلاین در این مرورگر پشتیبانی نمی‌شود.";
+    return;
+  }
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("./sw.js").then(function () {
+      status.textContent = "ذخیره آفلاین فعال شد؛ صفحه را یک‌بار آنلاین باز نگه دارید تا لوگو ذخیره شود.";
+      status.classList.add("ready");
+    }).catch(function () {
+      status.textContent = "ذخیره آفلاین فعال نشد؛ پشتیبانی مرورگر را بررسی کنید.";
+    });
+  });
+})();
+</script>
 </body></html>
